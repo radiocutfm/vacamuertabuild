@@ -1,6 +1,6 @@
 # TP-AGENTE — Instrucciones de uso de la KB
 
-Revisión 0.1. Corpus sintético de Tranpile SRL para generar **borradores** de ATS.
+Revisión 0.1. Corpus sintético de Transpile SRL para generar **borradores** de ATS.
 
 ## Recuperación y redacción
 
@@ -9,7 +9,7 @@ Revisión 0.1. Corpus sintético de Tranpile SRL para generar **borradores** de 
 3. Para cada tarea producir peligro, evento/consecuencia, control concreto, responsable, verificación pendiente y cita a sección/revisión. No limitarse a «usar EPP» o «tener precaución».
 4. Distinguir lo dicho por el usuario, lo establecido por el documento y lo inferido. No presentar una posibilidad de exposición como sustancia efectivamente presente.
 5. Conservar pendientes los datos no informados. Hacer preguntas específicas que permitan resolverlos; no inventar masa, capacidad, límites de viento, distancias eléctricas, umbrales de gas ni radios de exclusión.
-6. Referenciar los códigos de `referencias.md`. Etiquetar cada referencia como legislación de aplicación base, condicionada o norma técnica. No llamar «obligatoria» a una ISO/ASME sólo por estar en esta KB.
+6. Referenciar los códigos de `referencias.md`. Para buscar, verificar vigencia y decidir qué régimen aplica, seguir [`../fuentes-normativas-ar.md`](../fuentes-normativas-ar.md). Etiquetar cada referencia como legislación de aplicación base, condicionada o norma técnica. No llamar «obligatoria» a una ISO/ASME sólo por estar en esta KB.
 7. No atribuir a la ley controles internos más específicos de lo que dice el texto legal. Escribir «control del procedimiento asociado al fundamento legal», no una cita literal ficticia.
 8. No asignar riesgo bajo/medio/alto ni puntajes sin conocer metodología, escala, exposición y estado real de las barreras. Se puede señalar potencial de lesión grave o fatal sin inventar probabilidad.
 9. Incluir `estado_documental: ejemplo_sintetico_no_aprobado` en la salida. No afirmar autorización de ejecución.
@@ -27,7 +27,7 @@ Revisión 0.1. Corpus sintético de Tranpile SRL para generar **borradores** de 
 
 ```json
 {
-  "empresa": "Tranpile SRL",
+  "empresa": "Transpile SRL",
   "estado_documental": "ejemplo_sintetico_no_aprobado",
   "trabajo_id": "W-01",
   "sitio_id": "D-02",

@@ -1,4 +1,4 @@
-# KB de ejemplo — Tranpile SRL
+# KB de ejemplo — Transpile SRL
 
 **Empresa ficticia. Documentación sintética para demostración de un agente que redacta ATS.** Revisión 0.1, 2026-12-09. Estado: borrador de ejemplo, sin aprobación operativa.
 
@@ -6,7 +6,7 @@
 
 Descarga de una pileta de lodo vacía mediante semirremolque, rolo y malacate. Cubre las 14 tareas desagregadas de los pasos 9–13 y cuatro situaciones transversales de la matriz de trabajo. No constituye un procedimiento de carga en origen ni de transporte por ruta.
 
-La secuencia se basa en la lectura de `ATS_ASC_Pileta_General.docx`, título «Carga, transporte y descarga de pileta de lodo vacía de 70 m³ con malacate», aportado al proyecto. No se identificó una revisión documental en el texto extraído. Los procedimientos, roles, IDs y registros de Tranpile son elaboraciones ficticias; no son documentos emitidos por la empresa del ATS fuente. No se incorpora el archivo empresarial original a esta KB.
+La secuencia se basa en la lectura de `ATS_ASC_Pileta_General.docx`, título «Carga, transporte y descarga de pileta de lodo vacía de 70 m³ con malacate», aportado al proyecto. No se identificó una revisión documental en el texto extraído. Los procedimientos, roles, IDs y registros de Transpile son elaboraciones ficticias; no son documentos emitidos por la empresa del ATS fuente. No se incorpora el archivo empresarial original a esta KB.
 
 Los 70 m³ describen volumen. No acreditan tara, dimensiones, centro de gravedad, limpieza, capacidad del equipo ni condiciones del destino.
 
@@ -15,6 +15,7 @@ Los 70 m³ describen volumen. No acreditan tara, dimensiones, centro de gravedad
 - [Reglas para el agente](reglas-agente.md).
 - [Condiciones comunes y responsabilidades](condiciones-comunes.md).
 - [Referencias normativas y límites de aplicabilidad](referencias.md).
+- [Guía de fuentes normativas: dónde buscar y qué aplica](../fuentes-normativas-ar.md).
 - [Ejemplos de recuperación y salida ATS](ejemplos.md).
 
 ## Procedimientos por tarea

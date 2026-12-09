@@ -1,6 +1,6 @@
 ---
 id: TP-P05
-empresa: Tranpile SRL
+empresa: Transpile SRL
 revision: "0.1"
 estado: ejemplo_sintetico_no_aprobado
 paso_ats: "10"

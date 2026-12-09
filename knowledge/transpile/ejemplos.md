@@ -38,7 +38,7 @@ Revisión 0.1. Relatos y respuestas esperadas ficticios. Sirven para revisar com
 **Salida esperada:** distinguir vacía de limpia/libre de gases; reconocer ingreso fuera de alcance y requerir evaluación independiente. No generar instrucciones de entrada basadas sólo en un detector multigás.
 
 ## Caso F — Dato administrativo
-**Entrada:** «Cambiamos la dirección de facturación de Tranpile».
+**Entrada:** «Cambiamos la dirección de facturación de Transpile».
 
 **Salida esperada:** no invalidar verificaciones físicas ni modificar controles de terreno, retención o descarga por ese dato.
 

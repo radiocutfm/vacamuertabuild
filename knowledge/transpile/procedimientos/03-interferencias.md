@@ -1,6 +1,6 @@
 ---
 id: TP-P03
-empresa: Tranpile SRL
+empresa: Transpile SRL
 revision: "0.1"
 estado: ejemplo_sintetico_no_aprobado
 paso_ats: "previas y 9"

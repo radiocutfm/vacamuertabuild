@@ -1,6 +1,6 @@
 ---
 id: TP-COM
-empresa: Tranpile SRL
+empresa: Transpile SRL
 revision: "0.1"
 estado: ejemplo_sintetico_no_aprobado
 ---
@@ -8,7 +8,7 @@ estado: ejemplo_sintetico_no_aprobado
 
 ## TP-COM-S1 — Responsabilidades
 
-- **Supervisor de Tranpile:** coordina con el responsable del sitio, define alcance y secuencia, verifica que las condiciones estén resueltas y registra cambios.
+- **Supervisor de Transpile:** coordina con el responsable del sitio, define alcance y secuencia, verifica que las condiciones estén resueltas y registra cambios.
 - **Chofer-operador:** inspecciona y opera el conjunto según su manual; conserva control de mandos y comunica fallas.
 - **Señalero único:** dirige movimientos desde una posición visible y protegida, con ruta de escape. Cualquier persona puede pedir parada; sólo el señalero designado da instrucciones ordinarias de movimiento.
 - **Ayudante:** manipula accesorios únicamente en la fase autorizada, con carga inmovilizada y fuera de zonas peligrosas.

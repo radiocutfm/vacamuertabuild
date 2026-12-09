@@ -16,7 +16,25 @@ Revisión 0.1, 2026-12-09. Las asociaciones son orientativas para la KB. **No se
 | AR-EC | Res. SRT 953/10: criterios de seguridad para espacios confinados, remisión a IRAM 3625 | Condicionada a actividad en espacio confinado; revisar texto, alcance y edición incorporada antes de diseñar ingreso. Referencia identificada, no verificada íntegramente. |
 | AR-RESIDUOS | Ley 24.051 y D. 831/93; legislación provincial de residuos y ambiente | Aplicación nacional condicionada por jurisdicción, residuo y operación. No presumir que todo lodo es peligroso ni que la ley nacional rige toda gestión local. Provincia y clasificación pendientes. |
 
-Los controles escritos para Tranpile son procedimientos internos de ejemplo asociados a estos fundamentos, no transcripciones legales. Manual del equipo, cálculo específico, permiso y requisitos del cliente deben identificarse por documento/revisión; no sustituirlos por una referencia genérica.
+### Legislación provincial
+
+Aplicable según el sitio. Ver el detalle y los límites de verificación en [`../fuentes-normativas-ar.md`](../fuentes-normativas-ar.md), sección 7.
+
+| Código | Disposición y materia | Aplicabilidad / estado de consulta |
+| --- | --- | --- |
+| AR-NQN-L3468 | Ley 3468/2024 de Neuquén: Secretaría de Trabajo, Policía del Trabajo y de Higiene y Seguridad; inspección, contratistas y suspensión por peligro inminente (art. 40 d) | Verificada en PDF oficial. Aplica a trabajos en Neuquén |
+| AR-NQN-R1-95 | Res. 1/95 de Neuquén: habilitación del Libro de Actividades del Servicio de Higiene y Seguridad | Verificada en portal oficial de Trabajo |
+| AR-NQN-CINQN-4-16 | Res. CINQN 4/16: registro de profesionales habilitados como responsables de Higiene y Seguridad | Verificada en el Colegio; alcance a confirmar |
+| AR-NQN-L3141 | Ley 3141: adhesión al Título I de la Ley 27.348 | Fuente secundaria; verificar texto |
+| AR-NQN-D2793 | Decreto 2793/2004: medicina del trabajo y SST en la Administración Pública Provincial | Verificado. **No aplica a empleador privado** |
+| AR-RN-L5852 | Ley 5852/2026 de Río Negro: Secretaría de Trabajo, Policía del Trabajo, inspección de SST, legajo e investigación de accidentes; sustituye la Ley K 5255 | Verificada en Legislatura. Vigencia a 30 días del B.O. 11/05/2026 |
+| AR-RN-L5255 | Ley K 5255/2017: régimen anterior de la Secretaría de Trabajo | **Sustituida por la Ley 5852.** No citar como vigente sin aclararlo |
+| AR-RN-L3803 | Ley 3803/2003: creación y competencia de la Secretaría de Estado de Trabajo | Antecedente; revisar relación con la Ley 5852 |
+| AR-RN-R436-19 | Res. 436/2019: Digesto de Rúbricas de Documentación Laboral | Verificada en portal de Trabajo |
+
+La normativa provincial se suma al régimen nacional y no lo reemplaza. Una ordenanza municipal rige sólo en su ejido. Provincia, yacimiento y municipio del sitio siguen pendientes en el caso W-01.
+
+Los controles escritos para Transpile son procedimientos internos de ejemplo asociados a estos fundamentos, no transcripciones legales. Manual del equipo, cálculo específico, permiso y requisitos del cliente deben identificarse por documento/revisión; no sustituirlos por una referencia genérica.
 
 ## Normas técnicas internacionales y extranjeras de uso internacional
 
